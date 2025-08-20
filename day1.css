@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html{
+    height: 100vh;
+    width: 100vw;
+    background-color: aquamarine;
+}
+
+header{
+    height: 20%;
+    width: 100%;
+    background-color: brown;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+header img{
+    height: 100px;
+    width: auto;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+header h1{
+    font-size: 120px;
+    color: antiquewhite;
+    padding-left: 20px;
+    padding-right: 50px;
+}
+
+header #Search{
+    height:auto;
+    width:200px;
+    border: 10px solid rgb(171, 226, 43);
+    background-color: cornsilk;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: rem;
+    padding-left: 10px;
+}
+
+header a{
+    text-decoration: none;
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: x-large;
+    font-weight: 800;
+}
+
+section{
+    height:60%;
+    width: 100%;
+    background-color: rgb(95, 149, 160);
+}
+
+section .Sec-Part-1{
+    height: 35%;
+    width: 100%;
+    background-color: darkgreen;
+    justify-items: center; 
+    align-content: center;  
+}
+
+section .Sec-Part-1 .SecBox{
+    height: 120px;
+    width: 1400px;
+    background-color: skyblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding-left: 25px;
+    padding-right: 25px;
+    border: 3px solid rgba(72, 189, 236, 0.965);
+    border-radius: 1rem;
+}
+
+section .Sec-Part-2{  
+    height: 65%;
+    width: 100%;
+    background-color: rgb(255, 251, 0);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+section .Sec-Part-2 .Table, .Image, .Video, .Map{
+    height: 250px;
+    width: 320px;
+    background-color: rgb(39, 155, 9);
+    border-radius: 2rem;
+    border: 3px solid snow;
+    align-content: center;
+    justify-items: center;
+    padding: 5px;
+}
+
+section .Sec-Part-2 .Table table, th, td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    font-size: x-large;
+}
+
+
+
+footer{
+    height: 20%;
+    width: 100%;
+    background-color: rgba(255, 136, 0, 0.722);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
